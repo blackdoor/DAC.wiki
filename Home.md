@@ -1,1 +1,1 @@
-Welcome to the DAC wiki!
+The behavior of cqbe is described by 3 documents. First [DHTwo5Six](https://github.com/blackdoor/DAC/wiki/DHTwo5Six) is a [DHT](http://en.wikipedia.org/wiki/Distributed_hash_table) protocol based on a hypercube overlay. Second [CRTFKT](https://github.com/blackdoor/DAC/wiki/CRTFKT) describes usage of DHTwo5Six for storing [public key certificates](http://en.wikipedia.org/wiki/Public_key_certificate) as well as certificate endorsements and revocations. Lastly NAME specifies the syntax of messages exchanged between nodes in CRTFKT.
