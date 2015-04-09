@@ -1,10 +1,71 @@
 # Requests
 ## Get
-``
+
+	{
+	  "id": 1164132160,
+	  "method": "GET",
+	  "params": {
+		"index": 1,
+		"destinationO": "FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF",
+		"sourcePort": 1234,
+		"sourceIP": "localhost"
+	  },
+	  "jsonrpc": "2.0"
+	}
+
 ## Put
+
+	{
+	  "id": 64231991,
+	  "method": "PUT",
+	  "params": {
+		"destinationO": "FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF",
+		"sourcePort": 1234,
+		"value": "AAAAAAAAAAAAAAAAAAAAAA==",
+		"sourceIP": "localhost"
+	  },
+	  "jsonrpc": "2.0"
+	}
+
 ## Ping
+
+	{
+	  "id": 704052953,
+	  "method": "PING",
+	  "params": {
+		"destinationO": "FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF",
+		"sourcePort": 1234,
+		"sourceIP": "localhost"
+	  },
+	  "jsonrpc": "2.0"
+	}
+
 ## Lookup
+
+	{
+	  "id": 307624970,
+	  "method": "LOOKUP",
+	  "params": {
+		"destinationO": "FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF:FF",
+		"sourcePort": 1234,
+		"sourceIP": "localhost"
+	  },
+	  "jsonrpc": "2.0"
+	}
 ## Shutdown
+Shutdown requests must be sent over the loopback interface. Rather than a JSON RPC response shutdowns do a quick handshake to confirm that the sender is in fact using the loopback interface and then shut down the node.
+
+	{
+	  "id": 222583153,
+	  "method": "SHUTDOWN",
+	  "params": {
+		"destinationO": "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00",
+		"sourcePort": 0,
+		"sourceIP": "localhost"
+	  },
+	  "jsonrpc": "2.0"
+	}
+
 # Responses
 Responses follow the JSON RPC 2.0 spec.  
 The result field of each successful response is a JSON object. Each contains 2 fields. Type is a one character string indicating the type of result. Result is a different type depending on the response.  
