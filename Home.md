@@ -2,4 +2,4 @@ We are living in an information age, and with the growing amount of data availab
 
 
 The behavior of the DH256 network is described in the following document:
-- [DHTwo5Six](https://github.com/blackdoor/DAC/wiki/DHTwo5Six) is a [DHT (http://en.wikipedia.org/wiki/Distributed_hash_table) protocol based on a hypercube overlay. 
+- [DHTwo5Six](https://github.com/blackdoor/DAC/wiki/DHTwo5Six) 
