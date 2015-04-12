@@ -1,7 +1,7 @@
 ##Summary
 A non-node address is an overlay address for which there is definitely not a node associated.
 
-Currently several types of non-node addresses exist:
+Several types of non-node addresses exist:
 * An address with all 0 bits
 * An address with all 1 bits
 * An L3Address with any port out of the IP addresses listed here: http://en.wikipedia.org/wiki/Reserved_IP_addresses. 
