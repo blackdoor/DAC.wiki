@@ -146,5 +146,30 @@ The result.result field for index is a JSON array of string formatted overlay ad
 	  "jsonrpc": "2.0"  
 	}
 
+## Ack
+
+	{  
+	  "id": 5,  
+	  "result": {  
+		"result": 
+		  true,  
+		"type": "A"  
+	  },  
+	  "jsonrpc": "2.0"  
+	}
+
+## Nak
+
+ 	{  
+	  "id": 5,  
+	  "result": {  
+		"result": 
+		  false,  
+		"type": "N"  
+	  },  
+	  "jsonrpc": "2.0"  
+	}
+
+
 ### Note about deprecated rpc format
 In a previous revision of response result schema there was no result.result and result.type, the result field just held what is now result.result. This can cause some issues if you are trying to use old things like is ValidoopResponse or if you try to pair new ResultRPCResponse objects with an old RPCHandler and/or Router.
