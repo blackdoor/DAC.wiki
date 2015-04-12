@@ -1,1 +1,0 @@
-The CRTFKT protocol is described [here.](https://docs.google.com/document/d/1Qxy-R0Mqld8a0t2Q8NOS9Nji1-_CfXcd0vWAZTZavA8/) 
