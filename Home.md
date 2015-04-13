@@ -1,11 +1,7 @@
-##DH256 
+
 Developers:
 
 Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
-
-Target Users:
-
-Enterprise Users, Private Parties
 
 
 ##Background
