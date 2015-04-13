@@ -1,4 +1,4 @@
-click [here](https://drive.draw.io/?#G0BzwlpERRf0XRbmd3UTlLc0lwVGs) to view the DH256 Flow Chart Diagram.
+click [here](https://drive.draw.io/?#G0BzwlpERRf0XRbmd3UTlLc0lwVGs) to view a DH256 flow chart diagram.
 
 click [here](https://docs.google.com/presentation/d/1kqSLSu2BvLT_V2kztcYTkprApwmPA-svF_FHhCbHZYE/edit#slide=id.g6d53e2379_00) to view DH256 animation of node communication.
 
