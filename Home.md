@@ -1,4 +1,4 @@
-DH256 Developer Team:
+DH256 Developers:
 
 Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
 
