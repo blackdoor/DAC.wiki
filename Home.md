@@ -1,6 +1,15 @@
-DH256 Developers:
+##DH256 
+Developers:
 
 Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
+
+Consultants:
+
+Richard Weeks, Dr. Yanping Zhang , Dr. Shawn Bowers
+
+Target Users:
+
+Enterprise Users, Private Parties
 
 
 ##Background
