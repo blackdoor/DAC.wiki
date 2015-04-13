@@ -1,3 +1,6 @@
+DH256 Developer Team: Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
+
+
 ##Background
 We are living in an information age, and with the growing amount of data available, the secure storage and accessibility of this data is of vital concern.  The standard for peer-to-peer key-value storage is the distributed hash table (DHT) implementation.  Currently, the designs available to us have security flaws impacting availability and the reliability; the security of these networks leaves much room for improvement. 
 
