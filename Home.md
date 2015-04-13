@@ -4,7 +4,7 @@ Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
 
 
 ##Background
-We are living in an information age, and with the growing amount of data available, the secure storage and accessibility of this data is of vital concern.  The accepted standard for peer-to-peer key-value storage is the distributed hash table (DHT) implementation.  However, the designs available to us have security flaws impacting both availability and reliability; the security of these networks leaves much room for improvement. 
+We are living in an information age, and with the growing amount of data available, the secure storage and accessibility of this data is of vital concern.  The accepted standard for peer-to-peer key-value storage is the distributed hash table (DHT) implementation.  Currently, the designs available to us have security flaws impacting both availability and reliability; the security of these networks leaves much room for improvement. 
 
 DH256 is a solution to the privacy threats that are present in existing designs, providing users with more reliable and resistant system. DH256 is the result of a Gonzaga University capstone computer science research project, suggested and led by Nathaniel Fischer.  The protocol, implementation source code and final analysis have been made available for public use under the MIT free software license.
 
