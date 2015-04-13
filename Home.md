@@ -9,7 +9,7 @@ We are living in the Age of Information, and with the growing amount of data ava
 
 DH256 is a solution to the privacy threats that are present in existing designs, providing users with more reliable and resistant system. DH256 is the result of a Gonzaga University capstone computer science research project, suggested and led by Nathaniel Fischer.  The protocol, implementation source code and final analysis have been made available for public use under the MIT free software license.
 
-The testing implementation will use socket connections on arbitrary ports, that are not SSH or HTTP ports, to communicate within and outside the Gonzaga WAN. Each Raspberry-Pi in the cluster will host one or more nodes in the network.         
+Deployment and testing will be done using a Raspberry pi cluster consisting of 20 different machines, each of which hosts multiple nodes in the network.  This initial testing ground is verification for the expected operation of DH256.
 
 The behavior of the DH256 network is described in the following document:
 - [DHTwo5Six](https://github.com/blackdoor/DAC/wiki/DHTwo5Six) 
