@@ -1,1 +1,0 @@
-click [here](https://docs.google.com/presentation/d/1kqSLSu2BvLT_V2kztcYTkprApwmPA-svF_FHhCbHZYE/edit#slide=id.g6d53e2379_00) to view DH256 animation.
