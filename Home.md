@@ -1,4 +1,5 @@
-DH256 Developer Team: Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
+DH256 Developer Team:
+Nathan Fischer, CJ Buresch, Anna Kocer, Yuriy Kravtsov, and Cyril van Dyke
 
 
 ##Background
