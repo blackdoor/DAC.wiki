@@ -1,2 +1,2 @@
-## Summary
-Keystore handles the encryption and retrieval of keys correlated with the storage location for the user's private keys, as well as the input and output of files.
+##Summary
+The Keystore package handles the encryption and retrieval of keys correlated with the storage location for the user's private keys, as well as the input and output of files.
