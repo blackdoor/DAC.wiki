@@ -12,4 +12,4 @@ DH256 is the result of a Gonzaga University capstone computer science research p
 Deployment and testing will be done using a Raspberry Pi cluster consisting of 20 different machines, each of which hosts multiple nodes in the network.  This initial testing ground is verification for the expected operation of DH256.
 
 The behavior of the DH256 network is described in the following document:
-- [DHTwo5Six](https://github.com/blackdoor/DAC/wiki/DHTwo5Six) 
+- [DHT256](https://docs.google.com/document/d/1Abq57OaVvTnL7HhxZA0dOrvG6s3JVCTjInFAvHM53iQ)
